@@ -11,6 +11,7 @@ hl.on("hyprland.start", function()
     -- Core Bar & Notifications
     hl.exec_cmd("waybar")
     hl.exec_cmd("swaync")
+    hl.exec_cmd("easyeffects --gapplication-service")
     hl.exec_cmd("awww-daemon & sleep 0.5 & awww init")
     hl.exec_cmd("nm-applet --indicator")
 
@@ -19,9 +20,6 @@ hl.on("hyprland.start", function()
 
     -- Setup hyprlock
     hl.exec_cmd("hyprlock --config /home/notsasby/.config/hypr/hyprlock.hl")
-
-    -- Setup screen sharing
-    hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
 
     -- Setup screen sharing
     hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
@@ -51,4 +49,5 @@ hl.on("hyprland.start", function()
 
     -- Monitor watcher
     hl.exec_cmd("~/.config/hypr/monitor_watcher.sh")
+
 end)
