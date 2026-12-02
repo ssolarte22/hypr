@@ -20,9 +20,7 @@ hl.env("MOZ_ENABLE_WAYLAND", "1")
 hl.env("ELECTRON_OZONE_PLATFORM_HINT", "wayland")
 hl.env("OZONE_PLATFORM", "wayland")
 
-hl.env("GTK_IM_MODULE","fcitx")
-hl.env("QT_IM_MODULE","fcitx")
-hl.env("XMODIFIERS","@im=fcitx5")
+hl.env("XMODIFIERS","@im=fcitx")
 
 hl.env("LIBVA_DRIVER_NAME", "iHD")
 hl.env("VDPAU_DRIVER", "va_gl")
