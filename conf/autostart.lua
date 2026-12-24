@@ -36,7 +36,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("gnome-keyring-daemon --start --components=secrets")
 
     -- Setup themes
-    hl.exec_cmd("~/.config/viegphunt/gtkthemes.sh")
+    hl.exec_cmd("~/.config/notsasb/gtkthemes.sh")
 
     -- Setup hypridle
     hl.exec_cmd("hypridle")

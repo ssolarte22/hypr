@@ -10,7 +10,7 @@
 local mainMod = "SUPER"
 
 -- Key Hint
-hl.bind(mainMod .. " + H", hl.dsp.exec_cmd("~/.config/viegphunt/key_hints.sh"))
+hl.bind(mainMod .. " + H", hl.dsp.exec_cmd("~/.config/notsasb/key_hints.sh"))
 
 -- Launch Applications
 hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(terminal))
@@ -30,11 +30,11 @@ hl.bind(mainMod .. " + J", function() hl.dispatch(hl.dsp.layout("togglesplit")) 
 
 -- Launchers & Scripts
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock --config /home/notsasby/.config/hypr/hyprlock.hl"))
-hl.bind("ALT + Space", hl.dsp.exec_cmd("~/.config/viegphunt/app_launcher.sh"))
-hl.bind(mainMod .. " + period", hl.dsp.exec_cmd("~/.config/viegphunt/emoji_launcher.sh"))
-hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("~/.config/viegphunt/clipboard_launcher.sh"))
-hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("~/.config/viegphunt/wallpaper_select.sh"))
-hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("~/.config/viegphunt/wallpaper_random.sh"))
+hl.bind("ALT + Space", hl.dsp.exec_cmd("~/.config/notsasb/app_launcher.sh"))
+hl.bind(mainMod .. " + period", hl.dsp.exec_cmd("~/.config/notsasb/emoji_launcher.sh"))
+hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("~/.config/notsasb/clipboard_launcher.sh"))
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("~/.config/notsasb/wallpaper_select.sh"))
+hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("~/.config/notsasb/wallpaper_random.sh"))
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("hyprshot -m region --freeze -o $HOME/Pictures/Screenshots"))
 
 -- Move focus
@@ -70,13 +70,12 @@ hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+"), { locked = true })
 hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"), { locked = true })
 hl.bind("XF86AudioMute", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"), { locked = true })
-hl.bind("XF86AudioMicMute", hl.dsp.exec_cmd("/home/notsasby/.config/hypr/toggle_mic.sh"), { locked = true })
+hl.bind("XF86AudioMicMute", hl.dsp.exec_cmd("/home/notsasby/.config/notsasb/toggle_mic.sh"), { locked = true })
 hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("brightnessctl s 10%+"), { locked = true })
 hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("brightnessctl s 10%-"), { locked = true })
 
--- hl.bind("switch:on:Lid Switch", hl.dsp.exec_cmd("hyprlock --config /home/notsasby/.config/hypr/hyprlock.hl"))
 -- Touchpad & Display
-hl.bind("SUPER + P", hl.dsp.exec_cmd("~/.config/hypr/display_switch.sh"))
+hl.bind("SUPER + P", hl.dsp.exec_cmd("~/.config/notsasb/display_switch.sh"))
 
 -- Touchpad toggle state variable
 local touchpad_enabled = true
